@@ -13,7 +13,7 @@ Learn/
 ├── C-Thread-Pool/           # C 语言线程池实现 (submodule)
 ├── ThreadPool/              # C++11 线程池学习 (submodule)
 ├── claude-code-guide/       # Claude Code 使用指南 (submodule)
-└── 深入理解计算机系统/       # CSAPP 学习笔记 (submodule)
+└── CSAPP/                   # 深入理解计算机系统学习笔记 (submodule)
 ```
 
 ## 子模块说明
@@ -34,8 +34,8 @@ C++11 header-only 线程池实现, 使用 std::future 返回结果.
 g++ -std=c++11 -pthread example.cpp -o example
 ```
 
-### 深入理解计算机系统
-CSAPP 学习笔记, 包含:
+### CSAPP
+深入理解计算机系统学习笔记, 包含:
 - 编译过程/ - GCC 编译4阶段 (预处理 -> 编译 -> 汇编 -> 链接)
 - 系统的硬件组成/ - 计算机硬件架构笔记
 
