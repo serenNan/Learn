@@ -1,0 +1,12 @@
+[submodule "C-Thread-Pool"]
+	path = C-Thread-Pool
+	url = ./C-Thread-Pool
+[submodule "ThreadPool"]
+	path = ThreadPool
+	url = ./ThreadPool
+[submodule "claude-code-guide"]
+	path = claude-code-guide
+	url = ./claude-code-guide
+[submodule "深入理解计算机系统"]
+	path = 深入理解计算机系统
+	url = ./深入理解计算机系统
