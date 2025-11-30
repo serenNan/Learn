@@ -10,22 +10,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ```
 Learn/
-├── C-Thread-Pool/           # C 语言线程池实现 (submodule)
 ├── ThreadPool/              # C++11 线程池学习 (submodule)
 ├── claude-code-guide/       # Claude Code 使用指南 (submodule)
 └── CSAPP/                   # 深入理解计算机系统学习笔记 (submodule)
 ```
 
 ## 子模块说明
-
-### C-Thread-Pool
-C 语言 POSIX 线程池库, 包含完整的测试套件.
-```bash
-# 编译示例
-gcc example.c thpool.c -D THPOOL_DEBUG -pthread -o example
-# 运行测试 (需在 tests/ 目录下)
-cd C-Thread-Pool/tests && ./threadpool.sh
-```
 
 ### ThreadPool
 C++11 header-only 线程池实现, 使用 std::future 返回结果.

@@ -1,12 +1,9 @@
-[submodule "C-Thread-Pool"]
-	path = C-Thread-Pool
-	url = ./C-Thread-Pool
 [submodule "ThreadPool"]
 	path = ThreadPool
-	url = ./ThreadPool
+	url = https://github.com/serenNan/ThreadPool.git
 [submodule "claude-code-guide"]
 	path = claude-code-guide
-	url = ./claude-code-guide
+	url = https://github.com/serenNan/claude-code-guide.git
 [submodule "CSAPP"]
 	path = CSAPP
-	url = ./CSAPP
+	url = https://github.com/serenNan/CSAPP.git
