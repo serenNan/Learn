@@ -7,3 +7,6 @@
 [submodule "CSAPP"]
 	path = CSAPP
 	url = https://github.com/serenNan/CSAPP.git
+[submodule "Cpp-Learn"]
+	path = Cpp-Learn
+	url = https://github.com/serenNan/Cpp-Learn.git
